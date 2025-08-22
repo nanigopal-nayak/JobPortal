@@ -1,0 +1,58 @@
+.job-section {
+  padding: 24px 0;
+}
+
+.job-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.job-heading {
+  font-size: 28px;
+  margin-bottom: 16px;
+  color: #f1f5f9;
+}
+
+.job-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.job-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.6);
+}
+
+.job-title {
+  font-size: 18px;
+  margin: 0;
+  color: #0f172a;
+}
+
+.job-company {
+  color: #475569;
+  font-size: 14px;
+}
+
+.job-meta {
+  font-size: 14px;
+  margin-top: 4px;
+  color: #334155;
+}
+
+.job-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 18px;
+  color: #f1f5f9;
+}
